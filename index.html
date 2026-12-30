@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMART AI | Ta'lim platformasi</title>
+  <style>
+    <?!= include('style'); ?>
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">SMART <span>AI</span></div>
+  <nav>
+    <a href="#home">Bosh sahifa</a>
+    <a href="#certificates">Sertifikatlar</a>
+    <a href="#ai">AI Ustoz</a>
+    <a href="#tests">Testlar</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="tag">KELAJAGINGIZ UCHUN ZAMONAVIY TA'LIM</p>
+      <h1>Bilim olishning<br><span>yangi bosqichi!</span></h1>
+      <p>SMART AI bilan o‘rganing, mashq qiling va bilimlaringizni rivojlantiring.</p>
+      <a href="#certificates" class="main-btn">Boshlash →</a>
+    </div>
+    <div class="hero-icon">🧠</div>
+  </section>
+
+  <section class="section" id="certificates">
+    <h2>Sertifikat imtihonlari</h2>
+    <p class="subtitle">O‘z maqsadingizga mos yo‘nalishni tanlang.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🌍</div>
+        <h3>IELTS</h3>
+        <p>Ingliz tili xalqaro imtihoniga tayyorlaning.</p>
+        <button class="main-btn" onclick="choose('IELTS')">Boshlash</button>
+      </div>
+      <div class="card">
+        <div class="card-icon">📘</div>
+        <h3>CEFR</h3>
+        <p>Ingliz tili darajangizni rivojlantiring.</p>
+        <button class="main-btn" onclick="choose('CEFR')">Boshlash</button>
+      </div>
+      <div class="card">
+        <div class="card-icon">🇺🇿</div>
+        <h3>Milliy sertifikat</h3>
+        <p>O‘zbekiston fanlari bo‘yicha tayyorlaning.</p>
+        <button class="main-btn" onclick="goTo('tests')">Fanlarni ko‘rish</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ai">
+    <h2>AI Ustoz</h2>
+    <p class="subtitle">Savollaringizga sun’iy intellekt yordamida javob oling.</p>
+    <div class="ai-panel">
+      <div class="ai-avatar">🤖</div>
+      <h3>SMART AI yordamchingiz</h3>
+      <div id="chat-box" class="chat-box">
+        <div class="message ai">Assalomu alaykum! Men SMART AI yordamchingizman. Sizga qanday yordam bera olaman?</div>
+      </div>
+      <div class="chat-input">
+        <input id="user-message" type="text" placeholder="Savolingizni yozing...">
+        <button class="main-btn" onclick="sendMessage()">Yuborish</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tests">
+    <h2>Bilimingizni sinab ko‘ring</h2>
+    <p class="subtitle">Fan tanlang va bilimingizni tekshiring.</p>
+
+    <div class="ai-panel">
+      <h3 id="selected-subject">Test yo‘nalishini tanlang</h3>
+      <p id="status">Quyidagi fanlardan birini tanlang.</p>
+
+      <div class="cards">
+        <button class="main-btn" onclick="choose('IELTS')">IELTS</button>
+        <button class="main-btn" onclick="choose('CEFR')">CEFR</button>
+        <button class="main-btn" onclick="choose('Ona tili va adabiyot')">Ona tili</button>
+        <button class="main-btn" onclick="choose('Matematika')">Matematika</button>
+        <button class="main-btn" onclick="choose('Tarix')">Tarix</button>
+        <button class="main-btn" onclick="choose('Biologiya')">Biologiya</button>
+        <button class="main-btn" onclick="choose('Kimyo')">Kimyo</button>
+        <button class="main-btn" onclick="choose('Fizika')">Fizika</button>
+        <button class="main-btn" onclick="choose('Geografiya')">Geografiya</button>
+      </div>
+
+      <div id="difficulty-area" style="display:none;">
+        <h3>Test darajasi</h3>
+        <button class="main-btn" onclick="startTest('easy')">Oson</button>
+        <button class="main-btn" onclick="startTest('medium')">O‘rtacha</button>
+        <button class="main-btn" onclick="startTest('hard')">Qiyin</button>
+      </div>
+
+      <div id="quiz-area"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 SMART AI. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script>
+  <?!= include('script'); ?>
+</script>
+</body>
+</html>
